@@ -1,0 +1,1 @@
+{"name":"mosquito-3am-one-line-20261222","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
